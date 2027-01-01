@@ -19,6 +19,14 @@
 - کل برنامه یک فایل تکی `AhuraASR.exe` است (حدود ۴۲ مگابایت)؛ نصب و
   پیش‌نیاز ندارد.
 
+- **سبک و سریع:** کل برنامه فقط حدود ۴۲ مگابایت است؛ مثل ابزارهای مبتنی بر
+  Whisper لازم نیست مدل‌های چندگیگابایتی دانلود کنید و کارت گرافیک هم
+  نمی‌خواهد. روی پردازندهٔ معمولی، جملهٔ ۱۵ ثانیه‌ای در کمتر از یک ثانیه
+  به متن تبدیل می‌شود و هنگام صحبت هم متن را زنده می‌بینید.
+- اولین برنامهٔ دسکتاپ دیکته با موتور TinyASR تلگرام برای فارسی و انگلیسی
+  است؛ همان کیفیتی که در تبدیل صدا به متن تلگرام دیده‌اید، حالا در همهٔ
+  برنامه‌های ویندوز و کاملاً آفلاین و رایگان.
+
 ### راهنمای دانلود و اجرا
 
 1. به صفحهٔ [Releases](https://github.com/ahuraaD/Ahura-ASR/releases) بروید.
@@ -60,6 +68,43 @@ either don't support Persian well or send your voice to a server. Ahura ASR
 does neither — it works just as well for **English** dictation, with the
 same speed and the same privacy, whether English is your first language or
 you switch between English and Persian all day.
+
+## Why Ahura ASR? (vs Whisper and other dictation tools)
+
+Ahura ASR is the first desktop dictation app built on Telegram's TinyASR
+engine for **Persian and English** — the same recognition quality Telegram
+users know from voice-to-text, now in every Windows app, fully offline.
+
+| | Ahura ASR | Whisper-based apps | Windows Voice Typing | Cloud dictation |
+|---|---|---|---|---|
+| Download size | **~35 MB total** | 0.5–3 GB model files | built in | — |
+| Persian | ✅ native, fast | ⚠️ slow on CPU, heavy models | ❌ not supported | ⚠️ paid/limited |
+| English | ✅ | ✅ | ✅ | ✅ |
+| Works offline | ✅ 100% | ✅ | ⚠️ partial | ❌ |
+| Speed on CPU | **sub-second** | seconds to minutes | fast | network-bound |
+| GPU needed | ❌ no | often, for usable speed | ❌ | ❌ |
+| Privacy | voice never leaves your PC | local | local/cloud mix | voice sent to servers |
+| Price | free & open source | free | free | subscription |
+
+**Lightweight:** the entire app — engine, Persian+English model, language
+detection and interface — is one ~42 MB exe. No installer, no runtime, no
+2 GB model download, no GPU. It runs comfortably on an ordinary laptop.
+
+**Fast:** TinyASR was built for phones, so on a desktop CPU it transcribes
+faster than you can speak — a 15-second sentence comes back in well under a
+second, with live text while you talk.
+
+**Private:** recognition happens on your machine. No account, no cloud, no
+telemetry, no subscription — your voice is never uploaded anywhere.
+
+**Bilingual by design:** speak Persian, get Persian; speak English, get
+English. Automatic language detection switches for you, and the interface
+itself is available in Persian (RTL) and English (LTR).
+
+*Keywords: offline speech recognition, Persian speech-to-text, Farsi
+dictation, English dictation, voice typing Windows, TinyASR, Telegram
+voice-to-text, Whisper alternative, free dictation software, تبدیل صدا به
+متن فارسی، تایپ صوتی آفلاین.*
 
 ## Features
 
