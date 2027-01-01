@@ -1,6 +1,6 @@
 # Ahura ASR
 
-**Fast, fully offline voice-to-text for Persian and English on Windows.**
+**Fast, fully offline voice-to-text for English and Persian on Windows.**
 
 Press your hotkey anywhere, speak, and the text is pasted right where you are
 typing. No account, no cloud, no internet — your voice never leaves your
@@ -19,9 +19,11 @@ The whole app — engine, models and interface — ships as **one single
 `AhuraASR.exe` file** (~42 MB). Nothing to install, no runtime dependencies,
 no DLLs to hunt down.
 
-It was created because good offline dictation for Persian is hard to find:
-most tools either don't support Persian well or send your voice to a server.
-Ahura ASR does neither.
+It was created because good offline dictation is hard to find: most tools
+either don't support Persian well or send your voice to a server. Ahura ASR
+does neither — it works just as well for **English** dictation, with the
+same speed and the same privacy, whether English is your first language or
+you switch between English and Persian all day.
 
 ## Features
 
