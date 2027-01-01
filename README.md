@@ -1,0 +1,132 @@
+# Ahura ASR
+
+**Fast, fully offline voice-to-text for Persian and English on Windows.**
+
+Press your hotkey anywhere, speak, and the text is pasted right where you are
+typing. No account, no cloud, no internet — your voice never leaves your
+computer.
+
+![Platform](https://img.shields.io/badge/platform-Windows-blue)
+![Offline](https://img.shields.io/badge/100%25-offline-green)
+![Languages](https://img.shields.io/badge/Persian%20%2B%20English-auto--detect-orange)
+
+## What is it?
+
+Ahura ASR is a lightweight dictation app built on
+[TinyASR](https://github.com/dkaraush/tinyasr), the speech recognition engine
+behind Telegram's voice-to-text, using its Persian + English (`en-fa`) model.
+The whole app — engine, models and interface — ships as **one single
+`AhuraASR.exe` file** (~42 MB). Nothing to install, no runtime dependencies,
+no DLLs to hunt down.
+
+It was created because good offline dictation for Persian is hard to find:
+most tools either don't support Persian well or send your voice to a server.
+Ahura ASR does neither.
+
+## Features
+
+- 🎙️ **Dictate anywhere** — global hotkey (default `F9`, fully customizable)
+  starts/stops recording in any app; the result is pasted at your cursor.
+- ✨ **Automatic language detection** — speak Persian and it writes Persian,
+  speak English and it writes English. Manual Persian/English modes are also
+  available.
+- 🔴 **Live partial text** — while you speak, a minimal floating pill shows a
+  pulsing record dot, a live waveform, a timer, and the text recognized so
+  far, updated about every second.
+- ⌨️ **Two recording modes** — click to start/stop, or hold-to-talk. Your
+  choice is saved.
+- 📊 **Dashboard** — real statistics from your own usage: total words,
+  dictation count, streak days, total time and speaking speed (WPM), plus
+  your current setup (model, engine, language, microphone).
+- 🕘 **History** — every dictation is saved locally with its date and time.
+  Search it, copy any entry with one click, edit it, delete it, or export
+  the whole history to a `.txt` file.
+- 🌐 **Bilingual interface** — Persian (right-to-left) and English
+  (left-to-right), switchable in one click.
+- 🔒 **Private by design** — recognition, language detection, history and
+  settings all stay on your device. The app makes no network requests.
+- ⚡ **Fast on CPU** — a 15-second Persian sentence transcribes in well under
+  a second on a typical machine. No GPU required.
+
+## Usage
+
+1. Download `AhuraASR.exe` from Releases and run it. (Windows SmartScreen may
+   warn because the file is not code-signed: choose **More info → Run
+   anyway**.)
+2. Put your cursor anywhere you can type.
+3. Press **F9**, speak, press **F9** again — the text appears.
+4. Press **Esc** while recording to cancel.
+
+Open the app window for the dashboard, history and settings: change the
+hotkey, recording mode, recognition language and interface language there.
+Settings and history are stored in `%APPDATA%\AhuraASR\`.
+
+## Requirements
+
+- Windows 10 or 11 (64-bit)
+- A microphone
+- ~42 MB of disk space. No internet connection needed, ever.
+
+## How it works
+
+| Part | Technology |
+| --- | --- |
+| Speech recognition | TinyASR engine (Rust) with the `en-fa` INT4 model |
+| Language identification | Telegram's `tinylid` model (Persian vs. English) |
+| Voice activity detection | Silero VAD |
+| Interface | Native Win32, hand-drawn, no GUI framework, no WebView |
+| Audio capture | Windows `waveIn`, resampled to 16 kHz mono |
+| Language of the app | Rust, single static binary, models embedded |
+
+The models are embedded into the executable at build time
+(`include_bytes!`), which is why one file is all you need.
+
+## Building from source
+
+Install Rust (MSVC toolchain) and Visual Studio Build Tools, fetch the
+models once with `scripts\download-models.ps1`, then:
+
+```bat
+set RUSTFLAGS=-C target-feature=+crt-static -L native=%CD%\implibs-msvc -l static=synchronization
+cargo build --release --manifest-path app\Cargo.toml
+```
+
+The result is `app\target\release\AhuraASR.exe` — a single self-contained
+file that only uses standard Windows system DLLs.
+`implibs-msvc\synchronization.lib` is a small static implementation of
+`WaitOnAddress` for Windows installs that lack that entry point.
+
+Cross-compiling from Linux works too with
+[`cargo-xwin`](https://github.com/rust-cross/cargo-xwin); see `BUILD.md`.
+
+Repository layout:
+
+```
+app/            the application (UI, recording, hotkey, history)
+app/models/     embedded models: en-fa.tzf, silero_vad.onnx, tinylid.bin
+upstream/       the TinyASR engine
+implibs-msvc/   static WaitOnAddress shim for older Windows installs
+```
+
+## Credits
+
+- Speech engine and models: [TinyASR](https://github.com/dkaraush/tinyasr)
+  by the Telegram team.
+- Voice activity detection: [Silero VAD](https://github.com/snakers4/silero-vad).
+
+## License
+
+The Ahura ASR application code is open source. The bundled TinyASR engine is
+licensed under Apache-2.0 (see `upstream/LICENSE`). Before redistributing
+the model files commercially, please check the terms of the original model
+release.
+
+## Author & support
+
+Created by **Ahura**.
+
+- Telegram: https://t.me/AhuraWork
+- Donate (Solana): `8Q27HUUFzQvcpLuYdssQYp594xsTTzr4u7qKFeUjeH5V`
+
+If Ahura ASR saves you typing time, a star on GitHub and a share with
+Persian-speaking friends mean a lot. ⭐

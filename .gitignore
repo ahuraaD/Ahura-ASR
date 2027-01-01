@@ -1,0 +1,7 @@
+/app/target/
+*.exe
+*.zip
+# model binaries are fetched by scripts/download-models.ps1
+/app/models/*.tzf
+/app/models/*.onnx
+/app/models/*.bin
