@@ -27,6 +27,12 @@
   است؛ همان کیفیتی که در تبدیل صدا به متن تلگرام دیده‌اید، حالا در همهٔ
   برنامه‌های ویندوز و کاملاً آفلاین و رایگان.
 
+- **نسخهٔ اندروید:** کیبورد صوتی مینیمال Ahura ASR برای گوشی هم هست؛ از
+  بخش Releases فایل `AhuraASR-android-v1.1.0.apk` را نصب کنید، در تنظیمات
+  کیبورد گوشی فعالش کنید و هرجا خواستید رویش سوییچ کنید. تا وقتی این
+  کیبورد انتخاب نشده هیچ مصرف باتری ندارد؛ دکمهٔ میکروفون را نگه دارید،
+  فارسی یا انگلیسی صحبت کنید و متن همان‌جا نوشته می‌شود.
+
 ### راهنمای دانلود و اجرا
 
 1. به صفحهٔ [Releases](https://github.com/ahuraaD/Ahura-ASR/releases) بروید.
@@ -145,6 +151,15 @@ voice-to-text, Whisper alternative, free dictation software, تبدیل صدا �
 Open the app window for the dashboard, history and settings: change the
 hotkey, recording mode, recognition language and interface language there.
 Settings and history are stored in `%APPDATA%\AhuraASR\`.
+
+## Android
+
+Ahura ASR is also a minimal offline voice keyboard for Android: install
+`AhuraASR-android-v1.1.0.apk` from Releases, enable it in your keyboard
+settings, switch to it anywhere, hold the mic button and speak Persian or
+English — the text is typed where you are. It uses no battery at all while
+another keyboard is selected, needs only the microphone permission, and
+works fully offline. Source is in `android/`.
 
 ## Requirements
 
