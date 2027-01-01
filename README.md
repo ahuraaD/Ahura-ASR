@@ -48,7 +48,7 @@
 
 ---
 
-**Fast, fully offline voice-to-text for English and Persian on Windows.**
+**Fast, fully offline voice-to-text for English and Persian — Windows app + Android voice keyboard.**
 
 Press your hotkey anywhere, speak, and the text is pasted right where you are
 typing. No account, no cloud, no internet — your voice never leaves your
@@ -108,9 +108,10 @@ English. Automatic language detection switches for you, and the interface
 itself is available in Persian (RTL) and English (LTR).
 
 *Keywords: offline speech recognition, Persian speech-to-text, Farsi
-dictation, English dictation, voice typing Windows, TinyASR, Telegram
+dictation, English dictation, voice typing Windows, Android voice keyboard,
+offline voice keyboard Android, speech-to-text Android, TinyASR, Telegram
 voice-to-text, Whisper alternative, free dictation software, تبدیل صدا به
-متن فارسی، تایپ صوتی آفلاین.*
+متن فارسی، تایپ صوتی آفلاین، کیبورد صوتی اندروید.*
 
 ## Features
 
