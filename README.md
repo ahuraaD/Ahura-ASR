@@ -2,9 +2,11 @@
 
 ## فارسی
 
-**اهورا ASR** یک برنامهٔ تبدیل صدا به متن برای ویندوز است که کاملاً آفلاین
-کار می‌کند؛ نه اینترنت می‌خواهد، نه حساب کاربری و صدای شما هیچ‌وقت از
-کامپیوترتان بیرون نمی‌رود.
+**اهورا ASR** یک برنامهٔ تبدیل صدا به متن فارسی و انگلیسی برای **ویندوز و
+اندروید** است که کاملاً آفلاین کار می‌کند؛ نه اینترنت می‌خواهد، نه حساب
+کاربری و صدای شما هیچ‌وقت از کامپیوتر یا گوشی‌تان بیرون نمی‌رود. در
+ویندوز با کلید سراسری در هر برنامه‌ای دیکته می‌کنید و در اندروید به‌صورت
+یک کیبورد صوتی سبک کار می‌کند که فقط وقتی رویش سوییچ می‌کنید فعال می‌شود.
 
 - در هر برنامه‌ای که هستید کلید سراسری را بزنید (پیش‌فرض `F9` است و در
   تنظیمات می‌توانید آن را به هر کلیدی که دوست دارید تغییر دهید)، فارسی یا
@@ -79,7 +81,7 @@ you switch between English and Persian all day.
 
 Ahura ASR is the first desktop dictation app built on Telegram's TinyASR
 engine for **Persian and English** — the same recognition quality Telegram
-users know from voice-to-text, now in every Windows app, fully offline.
+users know from voice-to-text, now in every Windows app and as an Android voice keyboard, fully offline.
 
 | | Ahura ASR | Whisper-based apps | Windows Voice Typing | Cloud dictation |
 |---|---|---|---|---|
