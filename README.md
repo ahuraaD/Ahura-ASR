@@ -1,15 +1,5 @@
 # Ahura ASR
 
-**Fast, fully offline voice-to-text for English and Persian on Windows.**
-
-Press your hotkey anywhere, speak, and the text is pasted right where you are
-typing. No account, no cloud, no internet — your voice never leaves your
-computer.
-
-![Platform](https://img.shields.io/badge/platform-Windows-blue)
-![Offline](https://img.shields.io/badge/100%25-offline-green)
-![Languages](https://img.shields.io/badge/Persian%20%2B%20English-auto--detect-orange)
-
 ## فارسی
 
 **اهورا ASR** یک برنامهٔ تبدیل صدا به متن برای ویندوز است که کاملاً آفلاین
@@ -41,6 +31,18 @@ computer.
    تنظیمات)، صحبت کنید و دوباره همان کلید را بزنید تا متن نوشته شود.
 
 ساخته‌شده توسط **Ahura** — ارتباط: [t.me/AhuraWork](https://t.me/AhuraWork)
+
+---
+
+**Fast, fully offline voice-to-text for English and Persian on Windows.**
+
+Press your hotkey anywhere, speak, and the text is pasted right where you are
+typing. No account, no cloud, no internet — your voice never leaves your
+computer.
+
+![Platform](https://img.shields.io/badge/platform-Windows-blue)
+![Offline](https://img.shields.io/badge/100%25-offline-green)
+![Languages](https://img.shields.io/badge/Persian%20%2B%20English-auto--detect-orange)
 
 ---
 
